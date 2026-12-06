@@ -4,6 +4,6 @@ Android ana ekranı için birikim widget'ı. Hedefe göre biriken parayı yüzde
 
 - Hedef tutarı ve kenardaki parayı elle girersin
 - Widget'tan ＋ Ekle / － Çıkar
-- Altta her gün değişen söz: ayet (sure ve ayet numarasıyla), kendi istatistiğin, benzetme, finansal özgürlük sözü
+- Altta durak noktalı ilerleme çubuğu ve tamamlanan yüzdeyle ilgili bilgiler
 
 APK: Releases → `birikim-widget.apk`

@@ -130,10 +130,10 @@ class MainActivity : Activity() {
             setPadding(dp(16), dp(14), dp(16), dp(14))
             background = cardBg()
         }
-        qc.addView(label("Bugünün sözü", 13f, 0xFFFACC15.toInt()))
+        qc.addView(label("İlerleme", 13f, 0xFFFACC15.toInt()))
+        qc.addView(ImageView(this).apply { setImageBitmap(Bar.make(Store.percent(this@MainActivity), 1000, 84)); adjustViewBounds = true; setPadding(0, dp(10), 0, dp(4)) }, lp())
         qc.addView(label(q.text, 18f, Color.WHITE).apply { setPadding(0, dp(6), 0, dp(4)) })
-        qc.addView(label("— ${q.source}", 13f, 0xFF5EEAD4.toInt()))
-        qc.addView(label("Sonraki söz ›", 15f, 0xFFFACC15.toInt()).apply {
+        qc.addView(label("Sonraki bilgi ›", 15f, 0xFFFACC15.toInt()).apply {
             gravity = Gravity.END
             setPadding(0, dp(10), 0, 0)
             setOnClickListener { Store.nextQuote(this@MainActivity); WidgetProvider.updateAll(this@MainActivity); render() }
@@ -206,7 +206,7 @@ class MainActivity : Activity() {
 
         root.addView(label(
             "Widget'ı ana ekrana eklemek için: ana ekranda boş bir yere uzun bas → Widget'lar → Birikim.\n\n" +
-            "Widget'ta ＋ ve － ile para ekleyip çıkarırsın. Söze dokununca bir sonraki söz gelir; söz her gün kendiliğinden de değişir. " +
+            "Widget'ta ＋ ve － ile para ekleyip çıkarırsın. Alttaki bilgiye dokununca sıradaki gelir; her gün kendiliğinden de değişir. " +
             "Halkaya dokununca bu ekran açılır. Bilgiler sadece bu telefonda durur.", 14f
         ).apply { setPadding(dp(4), dp(18), dp(4), 0) })
     }

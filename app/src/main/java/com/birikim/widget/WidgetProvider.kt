@@ -45,10 +45,10 @@ class WidgetProvider : AppWidgetProvider() {
             rv.setTextViewText(R.id.title, Store.name(ctx).uppercase(Store.TR))
             rv.setTextViewText(R.id.saved, Store.money(Store.saved(ctx)))
             rv.setTextViewText(R.id.target,
-                if (target > 0) "Hedef: ${Store.money(target)}" else "Hedef koymak için dokun")
+                if (target > 0) "/ ${Store.money(target)} hedef" else "Hedef koymak için dokun")
             val q = Quotes.today(ctx)
             rv.setTextViewText(R.id.quote, q.text)
-            rv.setTextViewText(R.id.source, "— ${q.source}")
+            rv.setImageViewBitmap(R.id.bar, Bar.make(Store.percent(ctx), 1000, 84))
 
             rv.setOnClickPendingIntent(R.id.ring, openMain(ctx))
             rv.setOnClickPendingIntent(R.id.title, openMain(ctx))
